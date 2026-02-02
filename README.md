@@ -3,11 +3,11 @@
 ## 📱 UI Screens
 
 ### Dashboard
-![Dashboard](screenshots/screen1.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### Transaction History
-![Transaction History](screenshots/screen2.png)
+![Transaction History](screenshots/transaction_history.png)
 
-### Add Card & QR Transfer
-![Add Card](screenshots/screen3.png)
+### Add Card
+![Add Card](screenshots/add_card.png)
 
